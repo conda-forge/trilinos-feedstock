@@ -16,7 +16,7 @@ source:
     - pytrilinos-python-version.patch
 
 build:
-  number: 5
+  number: 6
   skip: win
 
 outputs:
